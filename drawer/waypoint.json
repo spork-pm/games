@@ -1,12 +1,12 @@
 {
-    "version": "1.2.6",
+    "version": "1.2.7",
     "description": "Native Battle.net alternative for Apple Silicon Macs: install, update and play Blizzard games without the Battle.net app",
     "homepage": "https://wowlocal.github.io/waypoint-launcher/",
     "license": "0BSD",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/wowlocal/waypoint-launcher/releases/download/v1.2.6/Waypoint-1.2.6.dmg",
-            "hash": "sha256:3c2fe6c1cda8387b491f53796351148f63f5a7c804711b570b9a5a3b238d5c92"
+            "url": "https://github.com/wowlocal/waypoint-launcher/releases/download/v1.2.7/Waypoint-1.2.7.dmg",
+            "hash": "sha256:369fb862f79c908d36fe4d68659b8b9655c0e3967ba73aa1ef6adaea228f6b55"
         }
     },
     "app": "Waypoint.app",
